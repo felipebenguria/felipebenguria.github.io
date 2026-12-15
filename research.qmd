@@ -7,7 +7,7 @@ title: "Research"
 ::: {.publication}
 ### 18) How to Grow an Invoicing Currency: Micro Evidence from Argentina
 <p style="font-weight: normal;">with Dennis Novy.</p>
-<p class="pub-meta">NBER International Seminar on Macroeconomics 2025. 
+<p class="pub-meta">NBER International Seminar on Macroeconomics 2025. </p>
 <strong><em>Journal of International Economics</em></strong>, Vol. 163, October 2026.</p>
 <div class="pub-links"><a href="papers/17_jie_bn.pdf" target="_blank" rel="noopener">PDF</a> · [Journal](https://www.sciencedirect.com/science/article/pii/S0022199626000802)</div>
 :::
@@ -33,31 +33,32 @@ title: "Research"
 :::
 
 ::: {.publication}
-### 14) Escaping the Trade War: Finance and Relational Supply Chains in the Adjustment to Trade Policy Shocks
+### 14) The Impact of NAFTA on U.S. Local Labor Market Employment
+<p class="pub-meta"><strong><em>Journal of Human Resources</em></strong>, Vol. 61, Issue 1, January 2026.</p>
+<div class="pub-links">[Journal](https://jhr.uwpress.org/content/61/1/1)</div>
+:::
+
+::: {.publication}
+### 13) Escaping the Trade War: Finance and Relational Supply Chains in the Adjustment to Trade Policy Shocks
 <p style="font-weight: normal;">with Felipe Saffie.</p>
 <p class="pub-meta"><strong><em>Journal of International Economics</em></strong>, Vol. 152, November 2024.</p>
 <div class="pub-links"><a href="papers/14_jie_bw.pdf" target="_blank" rel="noopener">PDF</a> · [Journal](https://www.sciencedirect.com/science/article/pii/S0022199624001144)</div>
 :::
 
 ::: {.publication}
-### 13) Trade Invoicing Currencies and Exchange Rate Pass-through: The Introduction of the Euro as a Natural Experiment
+### 12) Trade Invoicing Currencies and Exchange Rate Pass-through: The Introduction of the Euro as a Natural Experiment
 <p style="font-weight: normal;">with Rodrigo Wagner.</p>
 <p class="pub-meta"><strong><em>Journal of International Economics</em></strong>, Vol. 150, July 2024.</p>
 <div class="pub-links"><a href="papers/13_jie_bs.pdf" target="_blank" rel="noopener">PDF</a> · [Journal](https://www.sciencedirect.com/science/article/pii/S0022199624000643)</div>
 :::
 
 ::: {.publication}
-### 12) The Transmission of Commodity Price Super-Cycles
+### 11) The Transmission of Commodity Price Super-Cycles
 <p style="font-weight: normal;">with Felipe Saffie and Sergio Urzua.</p>
 <p class="pub-meta"><strong><em>Review of Economic Studies</em></strong>, Vol. 91, Issue 4, July 2024.</p>
 <div class="pub-links"><a href="papers/12_restud_bsu.pdf" target="_blank" rel="noopener">PDF</a> · [Journal](https://www.restud.com/the-transmission-of-commodity-price-super-cycles/)</div>
 :::
 
-::: {.publication}
-### 11) The Impact of NAFTA on U.S. Local Labor Market Employment
-<p class="pub-meta"><strong><em>Journal of Human Resources</em></strong>, Vol. 61, Issue 1, January 2026.</p>
-<div class="pub-links">[Journal](https://jhr.uwpress.org/content/61/1/1)</div>
-:::
 
 ::: {.publication}
 ### 10) The Global Impact of the U.S.-China Trade War: Firm-Level Evidence
