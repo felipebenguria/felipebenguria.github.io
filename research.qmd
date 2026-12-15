@@ -8,7 +8,7 @@ title: "Research"
 ### 18) How to Grow an Invoicing Currency: Micro Evidence from Argentina
 <p style="font-weight: normal;">with Dennis Novy.</p>
 <p class="pub-meta">NBER International Seminar on Macroeconomics 2025. </p>
-<strong><em>Journal of International Economics</em></strong>, Vol. 163, October 2026.</p>
+<p class="pub-meta"><strong><em>Journal of International Economics</em></strong>, Vol. 163, October 2026.</p>
 <div class="pub-links"><a href="papers/17_jie_bn.pdf" target="_blank" rel="noopener">PDF</a> · [Journal](https://www.sciencedirect.com/science/article/pii/S0022199626000802)</div>
 :::
 
